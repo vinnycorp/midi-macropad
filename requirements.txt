@@ -1,0 +1,13 @@
+# Generic MIDI backend (any controller)
+mido
+python-rtmidi
+
+# Keyboard/mouse output + tray icon
+keyboard
+pystray
+pillow
+
+# Optional: enables the Novation Launchpad 8x8 grid + RGB view.
+# The app runs fine without these (generic MIDI-learn still works).
+launchpad_py
+pygame

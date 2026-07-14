@@ -1,0 +1,33 @@
+{
+  "0,1": { "type": "hotkey", "value": "play/pause media", "label": "Play/Pause" },
+  "1,1": { "type": "hotkey", "value": "previous track", "label": "Prev" },
+  "2,1": { "type": "hotkey", "value": "next track", "label": "Next" },
+  "3,1": { "type": "hotkey", "value": "volume down", "label": "Vol -" },
+  "4,1": { "type": "hotkey", "value": "volume up", "label": "Vol +" },
+  "5,1": { "type": "hotkey", "value": "volume mute", "label": "Mute" },
+
+  "0,2": { "type": "hotkey", "value": "ctrl+c", "label": "Copy" },
+  "1,2": { "type": "hotkey", "value": "ctrl+v", "label": "Paste" },
+  "2,2": { "type": "hotkey", "value": "ctrl+x", "label": "Cut" },
+  "3,2": { "type": "hotkey", "value": "ctrl+z", "label": "Undo" },
+  "4,2": { "type": "hotkey", "value": "ctrl+y", "label": "Redo" },
+  "5,2": { "type": "hotkey", "value": "ctrl+a", "label": "Select All" },
+  "6,2": { "type": "hotkey", "value": "ctrl+s", "label": "Save" },
+
+  "0,3": { "type": "run", "value": "notepad", "label": "Notepad" },
+  "1,3": { "type": "run", "value": "calc", "label": "Calculator" },
+  "2,3": { "type": "run", "value": "explorer", "label": "Explorer" },
+  "3,3": { "type": "run", "value": "taskmgr", "label": "Task Mgr" },
+  "4,3": { "type": "run", "value": "explorer ms-screenclip:", "label": "Snip" },
+  "5,3": { "type": "run", "value": "explorer ms-settings:", "label": "Settings" },
+
+  "0,4": { "type": "hotkey", "value": "windows+left", "label": "Snap L" },
+  "1,4": { "type": "hotkey", "value": "windows+right", "label": "Snap R" },
+  "2,4": { "type": "hotkey", "value": "windows+up", "label": "Max" },
+  "3,4": { "type": "hotkey", "value": "windows+down", "label": "Min" },
+  "4,4": { "type": "hotkey", "value": "windows+tab", "label": "Task View" },
+  "5,4": { "type": "hotkey", "value": "windows+d", "label": "Desktop" },
+
+  "0,5": { "type": "text", "value": "you@example.com", "label": "Email" },
+  "1,5": { "type": "open", "value": "https://github.com", "label": "GitHub" }
+}

@@ -1,0 +1,22 @@
+# Personal mapping — never publish (contains your paths, links, layout).
+# Ship bindings.example.json instead; the app copies it to bindings.json on first run.
+bindings.json
+
+# Local app state / preferences
+config.json
+
+# Windows shortcuts (machine-specific)
+*.lnk
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Logs / temp
+*.log
+_run.log*
+_*.py
+_*.vbs
